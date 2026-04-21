@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Math2Comp2RETAKEEMAHINCU/Math2Comp2RETAKEEMAHINCU.vcxproj" />
+</Solution>
